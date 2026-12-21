@@ -1,0 +1,23 @@
+{
+ "app": "wildcraft",
+ "version": "1.54.0",
+ "versionCode": 15400,
+ "nativeMin": 2,
+ "apkRequired": false,
+ "files": [
+  {
+   "path": "assets/index-b5m9skee.js",
+   "sha256": "ab8c29b7cfb39b82b44e3a617ac55d73e98a5d729b4db32ae8bf6bb10ac48b01",
+   "size": 1919941,
+   "url": "https://anassarker.github.io/wildcraft-updates/files/ab8c29b7cfb39b82b44e3a617ac55d73e98a5d729b4db32ae8bf6bb10ac48b01"
+  },
+  {
+   "path": "assets/index-cngf118q.css",
+   "sha256": "11571b38944ae3bc3c196eefc950448d1c9bd81457cef796ceefe42cec5c5213",
+   "size": 53534,
+   "url": "https://anassarker.github.io/wildcraft-updates/files/11571b38944ae3bc3c196eefc950448d1c9bd81457cef796ceefe42cec5c5213"
+  }
+ ],
+ "publishedAt": "2026-12-21T17:18:44.011Z",
+ "signature": "7G9qB0nS+86IxKP2n1UuESDmvCNgG/DgvT1bH0mpv5OqYXrvuWCdCHCSdW44C7P3htcNIAW13CGp0hok1ZwAuw=="
+}
