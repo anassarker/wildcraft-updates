@@ -6,9 +6,10 @@
 // them. Hashed assets and content-addressed update files never
 // change under their names, so those are cache-first. Saves live
 // in IndexedDB and are not touched here at all.
-const CACHE = "wildcraft-shell-v1";
+const CACHE = "wildcraft-shell-v2";
 const SHELL = ["./", "./index.html", "./loader.js", "./manifest.webmanifest",
-  "./icon-192.png", "./icon-512.png"];
+  "./icon-192.png", "./icon-512.png",
+  "./assets/index-80zb3hmb.js", "./assets/index-nn82nwkr.css"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
 });
@@ -23,8 +24,10 @@ self.addEventListener("fetch", (e) => {
   if (url.pathname.endsWith("/manifest.json") || url.pathname.endsWith("/server.json")) return;
   if (e.request.mode === "navigate") {
     e.respondWith(fetch(e.request).then((r) => {
-      const copy = r.clone();
-      caches.open(CACHE).then((c) => c.put("./index.html", copy));
+      if (r.ok) {
+        const copy = r.clone();
+        caches.open(CACHE).then((c) => c.put("./index.html", copy));
+      }
       return r;
     }).catch(() => caches.match("./index.html")));
     return;
