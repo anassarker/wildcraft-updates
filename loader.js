@@ -47,6 +47,15 @@
       });
     });
     function start(manifest) {
+      // Shell guard (v1.61.0): a staged bundle that needs a newer
+      // native shell than the one carrying it never boots; the
+      // bundled copy runs and the update check asks for the APK.
+      var bridge = window.WildcraftAndroid;
+      var shell = bridge ? (bridge.shellVersion ? bridge.shellVersion() : 2) : 999;
+      if ((manifest.nativeMin || 0) > shell) {
+        kv("delete", "pending", null, function () { bundled(); });
+        return;
+      }
       // A newer bundled APK always wins over an older download.
       var newer = manifest.version.split(".").map(Number), b = B.version.split(".").map(Number);
       for (var i = 0; i < 3; i++) { if (newer[i] !== b[i]) { if (newer[i] < b[i]) return bundled(); break; } if (i === 2) return bundled(); }
