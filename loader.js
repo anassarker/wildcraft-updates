@@ -4,6 +4,17 @@
 (function () {
   var B = window.__WILDCRAFT_BUNDLED__;
   function load(files, blobs) {
+    // Hero GLBs (v1.64.0): delta copies live as blobs; publish
+    // file-name -> blob URL for AssetManager.resolveHeroUrl.
+    // Bundled copies need no map: they sit in assets/ on disk.
+    var assetMap = {};
+    files.forEach(function (f) {
+      if (f.path.endsWith(".glb") && blobs && blobs[f.sha256]) {
+        assetMap[f.path.split("/").pop()] =
+          URL.createObjectURL(new Blob([blobs[f.sha256]], { type: "model/gltf-binary" }));
+      }
+    });
+    if (Object.keys(assetMap).length) window.__WILDCRAFT_ASSETS__ = assetMap;
     files.forEach(function (f) {
       var url = blobs && blobs[f.sha256] ? URL.createObjectURL(new Blob([blobs[f.sha256]], { type: f.path.endsWith(".css") ? "text/css" : "text/javascript" })) : "./" + f.path;
       if (f.path.endsWith(".css")) { var l = document.createElement("link"); l.rel = "stylesheet"; l.href = url; document.head.appendChild(l); }
