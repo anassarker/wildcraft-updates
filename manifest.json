@@ -1,24 +1,24 @@
 {
  "app": "wildcraft",
- "version": "1.64.0",
- "versionCode": 16400,
+ "version": "1.65.0",
+ "versionCode": 16500,
  "nativeMin": 4,
  "apkRequired": false,
  "apkUrl": "https://anassarker.github.io/wildcraft-updates/WILDCRAFT.apk",
  "files": [
   {
-   "path": "assets/index-r8thqnc0.css",
-   "sha256": "8c793ad6e1f4fbd3773ed398f265d9a0ca662b24784a6c364f5f5ffc6d272257",
-   "size": 57593,
-   "url": "https://anassarker.github.io/wildcraft-updates/files/8c793ad6e1f4fbd3773ed398f265d9a0ca662b24784a6c364f5f5ffc6d272257"
+   "path": "assets/index-jeswd329.js",
+   "sha256": "de772c603a8393cbe6c8e040c1b8c19e1b33c01c2633ee00b19d98ea88b412d4",
+   "size": 8314436,
+   "url": "https://anassarker.github.io/wildcraft-updates/files/de772c603a8393cbe6c8e040c1b8c19e1b33c01c2633ee00b19d98ea88b412d4"
   },
   {
-   "path": "assets/index-w5bvz0ed.js",
-   "sha256": "791775af6838bdc8878ccd1553648c7e17e3cf57d396c1d070ed497399a503c3",
-   "size": 8310371,
-   "url": "https://anassarker.github.io/wildcraft-updates/files/791775af6838bdc8878ccd1553648c7e17e3cf57d396c1d070ed497399a503c3"
+   "path": "assets/index-nqsh358t.css",
+   "sha256": "42f1c0fccba6fefc8824aeae23076aa34b97d50130e7a0f686a1918837d87e44",
+   "size": 57301,
+   "url": "https://anassarker.github.io/wildcraft-updates/files/42f1c0fccba6fefc8824aeae23076aa34b97d50130e7a0f686a1918837d87e44"
   }
  ],
- "publishedAt": "2026-12-25T11:41:36.342Z",
- "signature": "/cHtXnoOwGXTgoVBaD+1Wors02NcozXEl76r2WweTFOYdQidcn7PbpWO0rLjg23BR2/UQCKJ4p30xCXV9mTtkw=="
+ "publishedAt": "2026-12-25T14:39:53.743Z",
+ "signature": "T/tp0QLXUeq3uQsw4oPClUfXBx5xHO1ci8eUctx0JfOER9enHqZyP/2mP5io943tLnO6ntzlMC95J8G0lC6Qnw=="
 }
