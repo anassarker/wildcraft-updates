@@ -4,14 +4,16 @@
 (function () {
   var B = window.__WILDCRAFT_BUNDLED__;
   function load(files, blobs) {
-    // Hero GLBs (v1.64.0): delta copies live as blobs; publish
+    // Hero GLBs + KTX2 PBR (v1.64.0/v1.67.0): delta copies live as blobs; publish
     // file-name -> blob URL for AssetManager.resolveHeroUrl.
     // Bundled copies need no map: they sit in assets/ on disk.
     var assetMap = {};
     files.forEach(function (f) {
-      if (f.path.endsWith(".glb") && blobs && blobs[f.sha256]) {
+      if ((f.path.endsWith(".glb") || f.path.endsWith(".ktx2")) && blobs && blobs[f.sha256]) {
         assetMap[f.path.split("/").pop()] =
-          URL.createObjectURL(new Blob([blobs[f.sha256]], { type: "model/gltf-binary" }));
+          URL.createObjectURL(new Blob([blobs[f.sha256]], {
+            type: f.path.endsWith(".ktx2") ? "image/ktx2" : "model/gltf-binary",
+          }));
       }
     });
     if (Object.keys(assetMap).length) window.__WILDCRAFT_ASSETS__ = assetMap;
