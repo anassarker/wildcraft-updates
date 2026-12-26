@@ -1,7 +1,7 @@
 {
  "app": "wildcraft",
- "version": "1.68.0",
- "versionCode": 16800,
+ "version": "1.69.0",
+ "versionCode": 16900,
  "nativeMin": 4,
  "apkRequired": false,
  "apkUrl": "https://anassarker.github.io/wildcraft-updates/WILDCRAFT.apk",
@@ -319,10 +319,10 @@
    "url": "https://anassarker.github.io/wildcraft-updates/files/548bd859512698c0c865a510ffb12dc77b5f87d27b9826892fafc241205a792c"
   },
   {
-   "path": "assets/index-5bznkrvt.js",
-   "sha256": "222678cd1e6bf5e285142409eaa4aa700cd38d91ce5a35898d318b74d961c2c0",
-   "size": 4408871,
-   "url": "https://anassarker.github.io/wildcraft-updates/files/222678cd1e6bf5e285142409eaa4aa700cd38d91ce5a35898d318b74d961c2c0"
+   "path": "assets/index-7rw6x694.js",
+   "sha256": "f8fd90f3c0aba8b10813b7ebf2bbc2cdd8d41229cad519e20d9d26ab0b3188be",
+   "size": 4409288,
+   "url": "https://anassarker.github.io/wildcraft-updates/files/f8fd90f3c0aba8b10813b7ebf2bbc2cdd8d41229cad519e20d9d26ab0b3188be"
   },
   {
    "path": "assets/index-b0967901.css",
@@ -451,16 +451,16 @@
    "url": "https://anassarker.github.io/wildcraft-updates/files/2a2fe2fb39ddb536cc508a842879b407b8018fa47a43dc5225f2f373d8cc145a"
   },
   {
-   "path": "assets/player-female-vjb6hxh6.glb",
-   "sha256": "2899a0f84e07225ec5d40d2880ae92517774932e042029e53aeb8a1d30871ce8",
-   "size": 862592,
-   "url": "https://anassarker.github.io/wildcraft-updates/files/2899a0f84e07225ec5d40d2880ae92517774932e042029e53aeb8a1d30871ce8"
+   "path": "assets/player-female-scmvscs2.glb",
+   "sha256": "323f113f73a84bc7f48f0aa4699f5c668da7e2a88082c8299d07441699fe34e7",
+   "size": 1238516,
+   "url": "https://anassarker.github.io/wildcraft-updates/files/323f113f73a84bc7f48f0aa4699f5c668da7e2a88082c8299d07441699fe34e7"
   },
   {
-   "path": "assets/player-male-yv9yrn0j.glb",
-   "sha256": "feaea053b11d4f8a22b23084dffd3671142928187be7e69675b718848a48c33f",
-   "size": 773252,
-   "url": "https://anassarker.github.io/wildcraft-updates/files/feaea053b11d4f8a22b23084dffd3671142928187be7e69675b718848a48c33f"
+   "path": "assets/player-male-vkg78hrt.glb",
+   "sha256": "f743b51c9adac069edee39ef3e41110e86f3939cf48c13d828e741a2445b8f5f",
+   "size": 1234076,
+   "url": "https://anassarker.github.io/wildcraft-updates/files/f743b51c9adac069edee39ef3e41110e86f3939cf48c13d828e741a2445b8f5f"
   },
   {
    "path": "assets/rabbit-dvqt2bab.glb",
@@ -859,6 +859,6 @@
    "url": "https://anassarker.github.io/wildcraft-updates/files/1cf182753e0849c91adf3c9750b4245f2203045e6202522991cac62bbd0465c7"
   }
  ],
- "publishedAt": "2026-12-26T08:00:38.431Z",
- "signature": "DpwzG5T5KVW32COqZCNeQxqIJz4im8DUgl0n75jnYuOrnY7UCOAG8arEizzsSecNuG4CazPjcHvDEfR2Den6tQ=="
+ "publishedAt": "2026-12-26T13:04:48.489Z",
+ "signature": "cpvGTq94Y/0UT3JhMwzIYP6/U1oYGs7bsp7VWd7n5BL1yuiOLwqRQyt7nS4pWXjiw7/CZCRHB5Pkpu/tppRfaw=="
 }
